@@ -1,0 +1,6 @@
+DB_NAME=blog_system
+DB_USER=myblog
+DB_PASSWORD=password
+DB_PORT=5432
+DB_HOST=localhost
+ALLOWED_HOST=127.0.0.1,localhost
